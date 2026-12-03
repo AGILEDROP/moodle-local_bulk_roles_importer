@@ -25,6 +25,18 @@ or a ZIP archive containing multiple XML files with Moodle role definitions. Aft
 The plugin processes each file and shows the results. It logs and skips files that are not valid Moodle role presets.
 If the upload cannot be saved, the ZIP archive cannot be extracted or the file cannot be read, an error is shown and no roles are imported.
 
+### Bulk Export
+
+Navigate to _Site administration > Users > Permissions > Export roles_. Select individual roles,
+or use **Select all/none**, then click **Download roles**. The download is a ZIP containing one standard
+Moodle XML preset per selected role, including when you select a single role.
+
+Upload this ZIP using **Import roles from a file** on another site, or extract the XML files for use
+in your Git repository. Presets include role metadata, context levels, system permissions and
+assign/override/switch/view references. Referenced roles must already exist on the destination site
+or be included in the export selection; they are not added automatically. User assignments and
+course or activity permission overrides are not exported. Export requires site configuration permission.
+
 ### Automatic Import
 
 Open _Site administration > Users > Permissions > Bulk Roles Importer settings_ and select **GitHub** or **GitLab**

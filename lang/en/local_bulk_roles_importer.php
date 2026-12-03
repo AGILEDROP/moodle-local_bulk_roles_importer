@@ -55,6 +55,14 @@ $string['error:unknown'] = 'Unknown error';
 $string['error:unknown_file'] = 'unknown file';
 $string['error:upload_failed'] = 'The uploaded file could not be saved. Please try again.';
 
+$string['export:description'] = 'Select roles to download as a ZIP containing one Moodle XML preset per role. Only selected roles are included. Roles referenced in assign, override, switch or view permissions must already exist on the destination site or be included in your selection. User role assignments and course or activity permission overrides are not exported.';
+$string['export:download'] = 'Download roles';
+$string['export:failed'] = 'The role export could not be created. Please try again.';
+$string['export:invalidroles'] = 'The selection contains an invalid role or a role that no longer exists. Reload the page and select the roles again.';
+$string['export:pagetitle'] = 'Export roles';
+$string['export:rolelabel'] = '{$a->name} ({$a->shortname})';
+$string['export:selectroles'] = 'Select at least one role to export.';
+
 $string['form:description'] = 'Description';
 $string['form:descriptiontext'] = 'You can upload either a single XML file, a ZIP file containing XML files.';
 $string['form:import'] = 'Import';

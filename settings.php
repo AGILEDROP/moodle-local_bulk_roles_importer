@@ -42,6 +42,15 @@ if ($hassiteconfig) {
         )
     );
 
+    $ADMIN->add(
+        'roles',
+        new admin_externalpage(
+            'local_bulk_roles_importer_export',
+            new lang_string('export:pagetitle', 'local_bulk_roles_importer'),
+            "$CFG->wwwroot/local/bulk_roles_importer/export.php"
+        )
+    );
+
     if ($ADMIN->fulltree) {
         // Main settings page.
         require_once(__DIR__ . "/settings/settings_main.php");

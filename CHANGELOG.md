@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Bulk role export from the Permissions administration menu. Select roles or all roles and download
+  a ZIP of standard Moodle XML presets compatible with the existing importer.
+
 ## [1.1.0] - 2026-11-17
 
 ### Added
